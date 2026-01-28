@@ -22,6 +22,8 @@ import jogo.JogoForca;
     - Lucas Rafael
     - João Fernando 
     - Kailane Eduarda
+    - Guilherme Christian
+    
  */
 public class TCPServer {
 

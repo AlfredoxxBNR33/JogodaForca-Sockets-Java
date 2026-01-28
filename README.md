@@ -6,6 +6,7 @@
 - Lucas Rafael
 - João Fernando
 - Kailane Eduarda
+- Guilherme Christian
 
 ## b) Descrição do jogo
 

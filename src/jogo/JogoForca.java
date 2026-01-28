@@ -10,6 +10,7 @@ import java.util.*;
     - Lucas Rafael
     - João Fernando 
     - Kailane Eduarda
+    - Guilherme Christian
  */
 
 public class JogoForca {

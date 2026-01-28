@@ -13,6 +13,7 @@ import java.net.Socket;
     - Lucas Rafael
     - João Fernando 
     - Kailane Eduarda
+    - Guilherme Christian
  */
 
 public class TCPClient {
